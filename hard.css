@@ -1,0 +1,31 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+.map {
+    background-color: yellow;
+    border: 1px solid aqua;
+    color:red;
+    text-decoration: none;
+    border-right: 50%;
+    border-left: 50%;
+    border-top: 50%;
+    border-bottom: 30%;
+    height: 500px;
+    width: 4000px;
+    padding: 4px;
+}
+
+#bg-color {
+    background-color: chartreuse;
+}
+
+img {
+    width: 90px;
+    height: 90px;
+}
